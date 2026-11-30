@@ -159,7 +159,13 @@ namespace BigAndSmall
                 for (int idx = returningSouls.Count - 1; idx >= 0; idx--)
                 {
                     ReturningSoulHolder soul = returningSouls[idx];
-                    if (soul.pawn.Spawned)
+                    if (soul?.pawn == null)
+                    {
+                        returningSouls.RemoveAt(idx);
+                        Log.ErrorOnce($"Detected a null or invalid pawn among pawns saved for Returning Soul.\n" +
+                            $"The pawn was most likely broken in your save file for issues likely unrelated to Returning Soul.", 1245695432);
+                    }
+                    else if (soul.pawn.Spawned)
                     {
                         returningSouls.RemoveAt(idx);
                         continue;

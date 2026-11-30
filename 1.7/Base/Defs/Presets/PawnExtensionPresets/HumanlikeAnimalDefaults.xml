@@ -1,0 +1,80 @@
+<Defs>
+  <!--
+    Much of the functionality here was moved over into Hediffs_SapientAnimals.
+
+    They can still be modified if you want to change things such as the default manipulation ability for the stages though.
+  -->
+  <BigAndSmall.PawnExtensionDef>
+    <defName>BS_DefaultAnimal_NoHands</defName>
+    <pawnExtension>
+      <hideHumanlikeRenderNodes>true</hideHumanlikeRenderNodes>
+      <disableFacialAnimations>true</disableFacialAnimations>
+      <apparelRestrictions>
+        <noArmor>true</noArmor>
+        <tags> <allowlist><li>BeltDefense</li></allowlist> </tags>
+        <apparelLayers>
+          <blacklist>
+            <li>Shell</li>
+            <li>Overhead</li>
+          </blacklist>
+        </apparelLayers>
+        <bodyPartGroups>
+          <blacklist>
+            <li>FullHead</li>
+          </blacklist>
+        </bodyPartGroups>
+      </apparelRestrictions>
+    </pawnExtension>
+  </BigAndSmall.PawnExtensionDef>
+
+  <BigAndSmall.PawnExtensionDef>
+    <defName>BS_DefaultAnimal_PoorHands</defName>
+    <pawnExtension>
+      <hideHumanlikeRenderNodes>true</hideHumanlikeRenderNodes>
+      <disableFacialAnimations>true</disableFacialAnimations>
+      <apparelRestrictions>
+        <noArmor>true</noArmor>
+        <tags>
+          <allowlist><li>BeltDefense</li></allowlist>
+        </tags>
+        <apparelLayers>
+          <blacklist>
+            <li>Shell</li>
+            <li>Overhead</li>
+          </blacklist>
+        </apparelLayers>
+        <bodyPartGroups>
+          <blacklist>
+            <li>FullHead</li>
+          </blacklist>
+        </bodyPartGroups>
+      </apparelRestrictions>
+    </pawnExtension>
+  </BigAndSmall.PawnExtensionDef>
+
+  <BigAndSmall.PawnExtensionDef>
+    <defName>BS_DefaultAnimal</defName>
+    <pawnExtension>
+      <hideHumanlikeRenderNodes>true</hideHumanlikeRenderNodes>
+      <disableFacialAnimations>true</disableFacialAnimations>
+      <canWieldThings>true</canWieldThings>
+      <apparelRestrictions>
+        <noArmor>true</noArmor>
+        <tags>
+          <allowlist><li>BeltDefense</li></allowlist>
+        </tags>
+        <apparelLayers>
+          <blacklist>
+            <li>Shell</li>
+            <li>Overhead</li>
+          </blacklist>
+        </apparelLayers>
+        <bodyPartGroups>
+          <blacklist>
+            <li>FullHead</li>
+          </blacklist>
+        </bodyPartGroups>
+      </apparelRestrictions>
+    </pawnExtension>
+  </BigAndSmall.PawnExtensionDef>
+</Defs>

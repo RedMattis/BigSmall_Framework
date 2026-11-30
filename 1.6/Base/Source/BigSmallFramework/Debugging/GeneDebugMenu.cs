@@ -107,23 +107,17 @@ namespace BigAndSmall.Debugging
 
                     new FloatMenuOption("Reapply Genes", delegate
                     {
-                        //List<DebugMenuOption> xenotypeLister = [];
-                        foreach (XenotypeDef allDef in DefDatabase<XenotypeDef>.AllDefs)
+                        var endoGeneDefs = pawn.genes.Endogenes.Select(g => g.def).ToList();
+                        var xenoGeneDefs = pawn.genes.Xenogenes.Select(g => g.def).ToList();
+                        GeneHelpers.RemoveAllGenesSlow(pawn);
+                        foreach (var geneDef in endoGeneDefs)
                         {
-                            var endoGeneDefs = pawn.genes.Endogenes.Select(g => g.def).ToList();
-                            var xenoGeneDefs = pawn.genes.Xenogenes.Select(g => g.def).ToList();
-                            GeneHelpers.RemoveAllGenesSlow(pawn);
-                            foreach (var geneDef in endoGeneDefs)
-                            {
-                                pawn.genes.AddGene(geneDef, false);
-                            }
-                            foreach (var geneDef in xenoGeneDefs)
-                            {
-                                pawn.genes.AddGene(geneDef, true);
-                            }
-
+                            pawn.genes.AddGene(geneDef, false);
                         }
-                        //Find.WindowStack.Add(new Dialog_DebugOptionListLister(xenotypeLister));
+                        foreach (var geneDef in xenoGeneDefs)
+                        {
+                            pawn.genes.AddGene(geneDef, true);
+                        }
                     }),
 
                     new FloatMenuOption("Remove overriden genes", delegate

@@ -1,0 +1,7 @@
+﻿[*.cs]
+
+# CS1591: Missing XML comment for publicly visible type or member
+dotnet_diagnostic.CS1591.severity = none
+
+# CS0626: Method, operator, or accessor is marked external and has no attributes on it
+dotnet_diagnostic.CS0626.severity = none

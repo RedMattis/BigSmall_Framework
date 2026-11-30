@@ -2,19 +2,16 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <Authors>RedMattis</Authors>
+    <AssemblyName>BigAndSmall</AssemblyName>
+    <OutDir>..\..\Assemblies\</OutDir> 
+    <RootNamespace>BigAndSmall</RootNamespace>
     
     <TargetFramework>net48</TargetFramework>
     <LangVersion>preview</LangVersion>
     <PlatformTarget>x64</PlatformTarget>
     
-    <OutDir>..\..\Assemblies\</OutDir> 
-    
-    <RootNamespace>BigAndSmall</RootNamespace>
-    <AssemblyName>BigAndSmall</AssemblyName>
-    
 		<DebugSymbols>false</DebugSymbols>
     <DebugType>none</DebugType>
-    
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <NoStdLib>true</NoStdLib>
     <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>

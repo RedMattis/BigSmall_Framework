@@ -809,10 +809,11 @@ namespace BigAndSmall
 
             if (fineManipulation < 0.99)
             {
-                float workspeedMult = Mathf.Lerp(1.0f, 0.65f, fineManipulation);
-                newThing.SetStatBaseValue(StatDefOf.WorkSpeedGlobal, newThing.GetStatValueAbstract(StatDefOf.WorkSpeedGlobal) * workspeedMult);
-                float surgeryMult = Mathf.Lerp(1.0f, 0.5f, fineManipulation);
-                newThing.SetStatBaseValue(StatDefOf.SurgerySuccessChanceFactor, newThing.GetStatValueAbstract(StatDefOf.SurgerySuccessChanceFactor) * surgeryMult);
+                // TODO: Move over into the poor/no hands hediffs instead.
+                //float workspeedMult = Mathf.Lerp(1.0f, 0.65f, fineManipulation);
+                //newThing.SetStatBaseValue(StatDefOf.WorkSpeedGlobal, newThing.GetStatValueAbstract(StatDefOf.WorkSpeedGlobal) * workspeedMult);
+                //float surgeryMult = Mathf.Lerp(1.0f, 0.5f, fineManipulation);
+                //newThing.SetStatBaseValue(StatDefOf.SurgerySuccessChanceFactor, newThing.GetStatValueAbstract(StatDefOf.SurgerySuccessChanceFactor) * surgeryMult);
             }
             if (pExt.isMechanical || animalThing.race.IsMechanoid)
             {

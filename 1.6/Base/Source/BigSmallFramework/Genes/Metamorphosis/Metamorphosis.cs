@@ -319,7 +319,7 @@ namespace BigAndSmall
             var disallowedCheckList = disallowedGenesChecksOnlyActiveGenes ? activeGenes : GeneHelpers.GetAllGeneDefs(pawn);
             if (disallowedGenes != null)
                 foreach (var gene in disallowedCheckList)
-                    if (disallowedCheckList.Contains(gene))
+                    if (disallowedGenes.Contains(gene))
                         return false;
             
             if (raceFilter != null)

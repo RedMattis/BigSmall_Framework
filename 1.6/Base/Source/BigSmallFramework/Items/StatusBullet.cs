@@ -62,6 +62,8 @@ namespace BigAndSmall
                 preExplosionSpawnThingDef: proj.preExplosionSpawnThingDef,
                 preExplosionSpawnChance: proj.preExplosionSpawnChance,
                 preExplosionSpawnThingCount: proj.preExplosionSpawnThingCount,
+                screenShakeFactor:proj.screenShakeFactor,
+                doVisualEffects:proj.doExplosionVFX,
                 direction: origin.AngleToFlat(destination)
                 );
             foreach (var otherPawn in pawnsInRange)

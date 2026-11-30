@@ -1,0 +1,54 @@
+<Defs>
+  
+  <BigAndSmall.PawnDiet>
+    <defName>BS_ChemRobotDiet</defName>
+    <!-- Don't accept drugs unless white-listed.-->
+    <alwaysAcceptProcessed>false</alwaysAcceptProcessed>
+    <alwaysAcceptNonIngestible>true</alwaysAcceptNonIngestible>
+    <alwaysAcceptNutrientPaste>false</alwaysAcceptNutrientPaste>
+
+    <foodFilters>
+      <whitelist>
+        <!-- <li>BS_AndroidFuel</li> -->
+      </whitelist>
+    </foodFilters>
+    <newFoodCategoryFilters>
+      <!-- Also ONLY the listed... -->
+      <whitelist>
+        <li>BS_ChemfuelLike</li>
+      </whitelist>
+    </newFoodCategoryFilters>
+  </BigAndSmall.PawnDiet>
+
+  <BigAndSmall.PawnDiet>
+    <defName>BS_EverythingAndFuel</defName>
+    <alwaysAcceptProcessed>true</alwaysAcceptProcessed>
+    <alwaysAcceptNonIngestible>true</alwaysAcceptNonIngestible>
+    <alwaysAcceptNutrientPaste>true</alwaysAcceptNutrientPaste>
+    <newFoodCategoryFilters>
+      <!-- Also everything normal, but also allows the normally restricted... -->
+      <allowlist>
+        <li>BS_ChemfuelLike</li>
+      </allowlist>
+    </newFoodCategoryFilters>
+  </BigAndSmall.PawnDiet>
+
+  <BigAndSmall.PawnDiet>
+    <defName>BS_Carnivore</defName>
+    <alwaysAcceptProcessed>true</alwaysAcceptProcessed>
+    <alwaysAcceptNonIngestible>true</alwaysAcceptNonIngestible>
+    <alwaysAcceptNutrientPaste>true</alwaysAcceptNutrientPaste>
+    <foodCategory>Carnivore</foodCategory>
+  </BigAndSmall.PawnDiet>
+
+
+  <BigAndSmall.PawnDiet>
+    <defName>BS_Herbivore</defName>
+    <alwaysAcceptProcessed>true</alwaysAcceptProcessed>
+    <alwaysAcceptNonIngestible>true</alwaysAcceptNonIngestible>
+    <alwaysAcceptNutrientPaste>true</alwaysAcceptNutrientPaste>
+    <foodCategory>Herbivore</foodCategory>
+  </BigAndSmall.PawnDiet>
+
+
+</Defs>

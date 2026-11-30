@@ -1,0 +1,8 @@
+<Defs>
+  <BigAndSmall.ItemRestrictionDef>
+    <defName>BS_ItemRestrictionDefaults</defName>
+    <restrictedTags>
+      <li>BS_GiantWeapon</li>
+    </restrictedTags>
+  </BigAndSmall.ItemRestrictionDef>
+</Defs>

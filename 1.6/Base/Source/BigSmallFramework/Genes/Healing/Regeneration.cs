@@ -16,7 +16,7 @@ namespace BigAndSmall
         protected override FloatRange TendingQualityRange { get; set; } = new(0.5f, 1.3f);
         public override void TickEvent()
         {
-            if (pawn?.genes is Pawn_GeneTracker genes && genes.HasActiveGene(BSDefs.Superclotting))
+            if (pawn?.genes is Pawn_GeneTracker genes && BSDefs.Superclotting != null && genes.HasActiveGene(BSDefs.Superclotting))
             {
                 hasSuperClotting = true;
             }
@@ -61,7 +61,7 @@ namespace BigAndSmall
                             {
                                 injury.Tended(TendingQualityRange.RandomInRange, TendingQualityRange.TrueMax, 1);
                             }
-                            else if (injury?.TryGetComp<HediffComp_TendDuration>() is var currentTend & currentTend.tendQuality < 0.5f)
+                            else if (injury?.TryGetComp<HediffComp_TendDuration>() is HediffComp_TendDuration currentTend && currentTend.tendQuality < 0.5f)
                             {
                                 currentTend.tendQuality = TendingQualityRange.RandomInRange;
                             }

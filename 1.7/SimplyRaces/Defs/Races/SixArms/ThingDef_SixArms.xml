@@ -1,0 +1,16 @@
+<Defs>
+  <ThingDef ParentName="Human" BS_Alt="ThingDef_AlienRace">
+    <defName>BS_SixArmedHuman</defName>
+    <label>Six Armed Human</label>
+    <description>A humanlike being with an excessively large number of arms.</description>
+    <statBases>
+    </statBases>
+    <race>
+      <body>BS_SixArmedHuman</body>
+      <useMeatFrom>Human</useMeatFrom>
+    </race>
+    <modExtensions>
+      <li Class="BigAndSmall.RaceExtension"> <raceHediff>BS_HumanoidWithSixArms_Race</raceHediff> </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

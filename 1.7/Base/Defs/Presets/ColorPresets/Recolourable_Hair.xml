@@ -1,0 +1,25 @@
+<Defs>
+  <BigAndSmall.ColorSettingDef>
+    <defName>BS_ColorableHairB</defName>
+    <color>
+      <customTagGraphicIsSet>
+        <tag><BS_CustomHairB Label="Hair Color B"/></tag>
+        <colorB>true</colorB>
+      </customTagGraphicIsSet>
+      <customClrTagA><BS_CustomHairB/></customClrTagA>
+    </color>
+  </BigAndSmall.ColorSettingDef>
+
+  <BigAndSmall.ColorSettingDef>
+    <defName>BS_ColorableHairC</defName>
+    <color>
+      <customTagGraphicIsSet>
+        <tag><BS_CustomHairC Label="Hair Color C"/></tag>
+        <colorC>true</colorC>
+      </customTagGraphicIsSet>
+      <customClrTagA><BS_CustomHairC/></customClrTagA>
+    </color>
+  </BigAndSmall.ColorSettingDef>
+
+
+</Defs>

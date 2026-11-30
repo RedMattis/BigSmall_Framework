@@ -31,4 +31,15 @@
     <li IfModNotActive="RedMattis.RedHealth">1.6/RedHealth</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">1.6/Mods/No_VEF</li>
   </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7/Base</li>
+    <li>1.7/SimplyRaces</li>
+    <li IfModActive="Ludeon.Rimworld.Biotech">1.7/DLC/Biotech</li>
+    <li IfModActive="erdelf.HumanoidAlienRaces,erdelf.HumanoidAlienRaces.dev">1.7/Mods/HAR</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">1.7/Mods/VEF</li>
+    <li IfModActive="nals.facialanimation">1.7/Mods/FacialAnim</li>
+    <li IfModNotActive="RedMattis.RedHealth">1.7/RedHealth</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">1.7/Mods/No_VEF</li>
+  </v1.7>
 </loadFolders>
