@@ -103,7 +103,7 @@ namespace BigAndSmall
             }
 
             // Ignore unspawned pawns, it just gets messy because of Ludeon hardcoding.
-            if (p.Spawned == true && p.GetCache() is BSCache cache && cache.isHumanlike)
+            if (p.Spawned == true && p.BSPawnCache is BSCache cache && cache.isHumanlike)
             {
 				if (cache.isBloodFeeder)
 					return true;
@@ -182,7 +182,7 @@ namespace BigAndSmall
             WillDietPermitEatingThing(ref canEatThing, ingester, __instance, null, false, false);
             // We're skipping the postfix if the character isn't spawned. Why you might ask? Because caravans don't check the food item's
             // Thing, only the ThingDef. This means we can't easily check if the item contains meat/vegtables. So we just skip it for everyone's sanity's sake.
-            if (ingester?.Spawned == true && ingester.GetCachePrepatched() is BSCache cache && cache.isHumanlike)
+            if (ingester?.Spawned == true && ingester.BSPawnCache is BSCache cache && cache.isHumanlike)
             {
                 if (!canEatThing && ingester.Faction == Faction.OfPlayerSilentFail)
                 {

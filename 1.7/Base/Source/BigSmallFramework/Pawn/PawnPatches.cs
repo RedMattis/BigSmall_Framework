@@ -47,7 +47,7 @@ namespace BigAndSmall
             {
                 return;
             }
-            if (__instance.pawn.GetCachePrepatched() is BSCache cache && cache.skillsDisabledByExtensions.Any())
+            if (__instance.pawn.BSPawnCache is BSCache cache && cache.skillsDisabledByExtensions.Any())
             {
                 if (cache.skillsDisabledByExtensions.Contains(__instance.def))
                 {
@@ -69,7 +69,7 @@ namespace BigAndSmall
                 return;
             }
             
-            if (__instance.pawn.GetCachePrepatched() is BSCache cache && cache.disabledWorkTypes.Any())
+            if (__instance.pawn.BSPawnCache is BSCache cache && cache.disabledWorkTypes.Any())
             {
                 foreach (var workType in cache.disabledWorkTypes)
                 {

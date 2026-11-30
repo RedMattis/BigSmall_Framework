@@ -30,7 +30,7 @@ namespace BigAndSmall
             {
                 return 0; 
             }
-            if (pawn.GetCachePrepatched() is BSCache cache)
+            if (pawn.BSPawnCache is BSCache cache)
             {
                 if (cache.canUseChargers)
                 {

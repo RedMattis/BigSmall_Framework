@@ -15,7 +15,7 @@ namespace BigAndSmall
         private static int lastTick = 0;
         public static void Postfix(ref float __result, Pawn __instance)
         {
-            if (__instance.GetCache() is BSCache cache && !cache.IsTempCache)
+            if (__instance.BSPawnCache is BSCache cache && !cache.IsTempCache)
             {
                 float newScale = __instance.BS_Backup_HealthScale = __result * cache.healthMultiplier;
                 if (!cache.injuriesRescaled)

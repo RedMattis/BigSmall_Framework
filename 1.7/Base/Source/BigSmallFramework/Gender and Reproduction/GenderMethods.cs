@@ -422,7 +422,7 @@ namespace BigAndSmall
         {
             try
             {
-                if (pawn.GetCachePrepatched() is BSCache cache)
+                if (pawn.BSPawnCache is BSCache cache)
                 {
                     bool hairSet = false;
                     bool headSet = false;

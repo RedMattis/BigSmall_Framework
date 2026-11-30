@@ -20,7 +20,7 @@ namespace BigAndSmall
 
             if (dinfo.Instigator is Pawn attacker && attacker.IsShambler)
             {
-                if (__instance is Pawn victim && victim.GetCachePrepatched() is BSCache cache && cache.deathlike)
+                if (__instance is Pawn victim && victim.BSPawnCache is BSCache cache && cache.deathlike)
                 {
                     if (Rand.Chance(0.3f) && victim.Faction != null)
                     {

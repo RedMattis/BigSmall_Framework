@@ -63,7 +63,7 @@ namespace BigAndSmall
         protected bool PowerGridSufficientPowerToStart => Power.PowerNet.CurrentStoredEnergy() >= MinimumBatteryChargeToUse;
         protected bool PowerGridSufficientPowerToContinue => Power.PowerNet.CurrentStoredEnergy() >= 10;
 
-        public virtual bool CanUseChargers(Pawn pawn) => pawn.GetCachePrepatched().canUseChargers;
+        public virtual bool CanUseChargers(Pawn pawn) => pawn.BSPawnCache.canUseChargers;
 
         protected override void TickInterval(int delta)
         {

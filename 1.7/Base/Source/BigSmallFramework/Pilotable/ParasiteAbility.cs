@@ -71,7 +71,7 @@ namespace BigAndSmall
             if (pawn == null) return false;
             if (pawn.BodySize * 0.8 < parent.pawn.BodySize)
             {
-                if (pawn.GetCachePrepatched() is BSCache cache && cache.isAmorphous && pawn.BodySize * 0.99 < parent.pawn.BodySize)
+                if (pawn.BSPawnCache is BSCache cache && cache.isAmorphous && pawn.BodySize * 0.99 < parent.pawn.BodySize)
                 {
 
                 }

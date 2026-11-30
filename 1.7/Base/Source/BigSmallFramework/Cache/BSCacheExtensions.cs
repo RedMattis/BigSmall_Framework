@@ -33,7 +33,7 @@ namespace BigAndSmall
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static ref BSCache GetCachePrepatched(this Pawn pawn)
         {
-            _placeholderCache = GetCacheUltraSpeed(pawn, canRegenerate: true);
+            _placeholderCache = pawn.BSPawnCache;
             return ref _placeholderCache;
         }
 
@@ -46,11 +46,11 @@ namespace BigAndSmall
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static ref BSCache GetCachePrepatchedThreaded(this Pawn pawn)
         {
-            _placeholderCacheThreaded = GetCacheUltraSpeed(pawn, canRegenerate:false);
+            _placeholderCacheThreaded = pawn.BSPawnCache;
             return ref _placeholderCacheThreaded;
         }
 
-        [Obsolete("Use pawn.GetCache() instead")]
+        [Obsolete("Use pawn.BSPawnCache instead")]
         public static BSCache GetCache(Pawn p) => p.BSPawnCache;
     }
 

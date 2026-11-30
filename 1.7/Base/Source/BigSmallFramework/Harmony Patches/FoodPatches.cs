@@ -15,7 +15,7 @@ namespace BigAndSmall
         public static void Prefix(ref Pawn ___pawn, out float __state)
         {
             __state = ___pawn.def.race.baseHungerRate;
-            if (___pawn.GetCachePrepatched() is BSCache sizeCache && ___pawn.DevelopmentalStage > DevelopmentalStage.Baby)
+            if (___pawn.BSPawnCache is BSCache sizeCache && ___pawn.DevelopmentalStage > DevelopmentalStage.Baby)
             {
                 float hungerRate = __state * Mathf.Max(sizeCache.scaleMultiplier.linear, sizeCache.scaleMultiplier.DoubleMaxLinear);
                 float finalHungerRate = Mathf.Lerp(__state, hungerRate, BigSmallMod.settings.hungerRate);

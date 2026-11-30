@@ -15,7 +15,7 @@ namespace BigAndSmall
         {
             Pawn pawn = __instance.pawn;
 
-            if (pawn.GetCache() is BSCache sizeCache)
+            if (pawn.BSPawnCache is BSCache sizeCache)
             {
                 __result = new Vector3(__result.x * sizeCache.headPositionMultiplier, __result.y, __result.z * sizeCache.headPositionMultiplier);
 
@@ -74,7 +74,7 @@ namespace BigAndSmall
             bool requestNewCache = threadStaticCache.pawn != ___pawn || threadStaticCache.cache.IsTempCache;
             if (requestNewCache)
             {
-                threadStaticCache.cache = ___pawn.GetCache();
+                threadStaticCache.cache = ___pawn.BSPawnCache;
                 threadStaticCache.pawn = ___pawn;
                 if (!threadStaticCache.cache.approximatelyNoChange)
                 {
@@ -155,7 +155,7 @@ namespace BigAndSmall
 
             if (threadStaticCache.pawn != ___pawn || threadStaticCache.tick10 != BS.Tick10)
             {
-                threadStaticCache.cache = ___pawn.GetCache();
+                threadStaticCache.cache = ___pawn.BSPawnCache;
                 threadStaticCache.pawn = ___pawn;
                 threadStaticCache.hasForcedRotDrawMode = threadStaticCache.cache.forcedRotDrawMode.HasValue;
                 threadStaticCache.rotDrawMode = threadStaticCache.cache.forcedRotDrawMode ?? RotDrawMode.Fresh;
@@ -220,7 +220,7 @@ namespace BigAndSmall
             {
                 return;
             }
-            var cache = pawn.GetCache();
+            var cache = pawn.BSPawnCache;
             //if (cache.changeIndex != threadStaticCache.changeIndex || threadStaticCache.pawn != pawn)
             //{
             //    threadStaticCache.cache = cache;

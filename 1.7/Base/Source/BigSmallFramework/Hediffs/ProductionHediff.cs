@@ -118,7 +118,7 @@ namespace BigAndSmall
 
         public static int ModifyProductionBasedOnSize(int result, Pawn pawn)
         {
-            var cache = pawn.GetCachePrepatched();
+            var cache = pawn.BSPawnCache;
 
             if (cache != null)
                 result = Math.Max(1, (int)(result * cache.scaleMultiplier.DoubleMaxLinear));

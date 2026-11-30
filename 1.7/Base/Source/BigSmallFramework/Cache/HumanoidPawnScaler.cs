@@ -33,7 +33,7 @@ namespace BigAndSmall
         static int threadGameInt = 0;
 
         [Obsolete("Use pawn.GetCache instead")]
-        public static BSCache GetCacheUltraSpeed(Pawn pawn, bool canRegenerate = false) => pawn.GetCache();
+        public static BSCache GetCacheUltraSpeed(Pawn pawn, bool canRegenerate = false) => pawn.BSPawnCache;
 
         private static void ClearSessionData()
         {

@@ -14,7 +14,7 @@ namespace BigAndSmall
     {
         public static void Postfix(ref float __result, LocalTargetInfo target)
         {
-            if (target.Thing is Pawn pawn && __result < 0.99f && pawn.GetCachePrepatched() is BSCache sizeCache)
+            if (target.Thing is Pawn pawn && __result < 0.99f && pawn.BSPawnCache is BSCache sizeCache)
             {
                 __result /= sizeCache.scaleMultiplier.linear;
                 if (__result >= 0.98)

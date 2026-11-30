@@ -244,7 +244,7 @@ namespace BigAndSmall.Debugging
         {
             foreach (Pawn pawn in Find.CurrentMap.thingGrid.ThingsAt(UI.MouseCell()).OfType<Pawn>())
             {
-                if (pawn.GetCache() is BSCache bCache)
+                if (pawn.BSPawnCache is BSCache bCache)
                 {
                     bCache.isJunkCache = true;
                 }
