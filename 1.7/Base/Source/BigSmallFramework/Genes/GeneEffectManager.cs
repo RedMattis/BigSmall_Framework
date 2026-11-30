@@ -104,7 +104,10 @@ namespace BigAndSmall
                             {
                                 sourceGene = gene
                             };
-                            pawn.story.traits.GainTrait(trait, suppressConflicts: true);
+                            if (pawn.story.traits.allTraits.Contains(trait) == false)
+                            {
+                                pawn.story.traits.GainTrait(trait, suppressConflicts: true);
+                            }
                         }
                     }
                 }
