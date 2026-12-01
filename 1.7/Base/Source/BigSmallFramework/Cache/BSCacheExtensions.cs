@@ -65,7 +65,12 @@ namespace BigAndSmall
         {
             Scribe_Deep.Look(ref __instance.BSPawnCache, "BS_PawnCache");
             Scribe_Values.Look(ref __instance.BS_Backup_HealthScale, "BS_BackupHealthScale");
+            if (__instance.BS_Backup_HealthScale <= 0.0001)
+            {
+                __instance.BS_Backup_HealthScale = 1;
+            }
             __instance.BSPawnCache?.pawn = __instance;
+
         }
     }
 
