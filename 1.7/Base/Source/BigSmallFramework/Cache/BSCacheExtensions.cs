@@ -65,7 +65,7 @@ namespace BigAndSmall
         {
             Scribe_Deep.Look(ref __instance.BSPawnCache, "BS_PawnCache");
             Scribe_Values.Look(ref __instance.BS_Backup_HealthScale, "BS_BackupHealthScale");
-            __instance.BSPawnCache.pawn = __instance;
+            __instance.BSPawnCache?.pawn = __instance;
         }
     }
 
@@ -78,6 +78,7 @@ namespace BigAndSmall
             [InjectedField(Default = 1)]
             public extern ref float BS_Backup_HealthScale { get; }
 
+            [Obsolete($"Use pawn.BSPawnCache instead")]
             public BSCache GetCache() => p.BSPawnCache;
         }
     }
