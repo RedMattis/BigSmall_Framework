@@ -40,6 +40,7 @@ namespace BigAndSmall
         {
             this.game = game;
             instance = this;
+            refreshQueue.Clear();
         }
 
         public override void FinalizeInit()
