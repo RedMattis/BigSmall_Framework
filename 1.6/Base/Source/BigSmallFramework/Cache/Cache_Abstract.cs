@@ -20,6 +20,12 @@ namespace BigAndSmall
         public static ConcurrentDictionary<T, V> Cache { get; set; } = new();
         protected readonly static ConcurrentDictionary<T, V> JunkCache = new();
 
+        public static void ClearAll()
+        {
+            Cache.Clear();
+            JunkCache.Clear();
+        }
+
         /// <summary>
         /// 
         /// </summary>
